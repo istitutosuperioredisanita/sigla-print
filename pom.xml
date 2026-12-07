@@ -42,7 +42,6 @@
     <spring-boot.version>4.1.1</spring-boot.version>
     <storage-cloud.version>3.0.2</storage-cloud.version>
     <jasperreports.version>7.1.0</jasperreports.version>
-    <lowagie.itext.version>2.1.7</lowagie.itext.version>
     <start-class>it.cnr.si.SiglaPrintApplication</start-class>
   </properties>
 
@@ -125,11 +124,7 @@
       <artifactId>jasperreports-spring</artifactId>
       <version>${jasperreports.version}</version>
     </dependency>
-    <dependency>
-      <groupId>com.lowagie</groupId>
-      <artifactId>itext</artifactId>
-      <version>${lowagie.itext.version}</version>
-    </dependency>
+
     <dependency>
       <groupId>com.oracle.ojdbc</groupId>
       <artifactId>ojdbc8</artifactId>
